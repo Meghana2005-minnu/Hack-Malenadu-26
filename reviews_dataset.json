@@ -1,0 +1,1883 @@
+[
+  {
+    "review_id": "R0001",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "the box arrived dented and torn. product seems fine but packaging is poor.",
+    "date": "2025-01-31",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0002",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Earbuds fine, packaging not fine. Box arrived squished and unsealed.",
+    "date": "2025-01-28",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0003",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Lightweight और responsive। पहले हफ्ते में ही pace में सुधार आया।",
+    "date": "2024-12-28",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0004",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Love the chocolate flavor. Blends smooth and the macros are on point.",
+    "date": "2024-09-28",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0005",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Best earbuds I have ever owned. Crystal clear audio and great bass.",
+    "date": "2025-02-14",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0006",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Protein content excellent ಆಗಿದೆ. 4 ವಾರದಲ್ಲಿ ಗಮನಾರ್ಹ ಫಲಿತಾಂಶ ಸಿಕ್ಕಿದೆ.",
+    "date": "2025-02-17",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0007",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Sizing is completely off. Ordered size 9, feels like size 8. Very disappointing.",
+    "date": "2025-01-28",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0008",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "ಎಲ್ಲಾ surfaces ಮೇಲೆ excellent grip ಇದೆ. ಮಳೆಯ ರಸ್ತೆಯಲ್ಲಿ morning run ಗೆ perfect.",
+    "date": "2024-12-30",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0009",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "ತಣ್ಣನೆಯ ಹಾಲಿನಲ್ಲಿ ತುಂಬಾ clump ಆಗುತ್ತದೆ. Blender ಉಪಯೋಗಿಸಿದರೂ ಕರಗುವುದಿಲ್ಲ.",
+    "date": "2024-10-15",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0010",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "These are fantastic! Great call quality, long battery, comfortable fit.",
+    "date": "2024-12-28",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0011",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Packaging is a joke — box rattling, no foam protection. Earbuds luckily fine.",
+    "date": "2024-11-06",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0012",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Oh yes these are definitely running shoes. For running to return them.",
+    "date": "2024-12-09",
+    "language": "English",
+    "ground_truth": "sarcastic"
+  },
+  {
+    "review_id": "R0013",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Best running shoes I have owned. Cushioning is perfect, no knee pain anymore.",
+    "date": "2025-01-19",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0014",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "best earbuds i have ever owned. crystal clear audio and great bass.",
+    "date": "2024-10-06",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0015",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "बहुत बढ़िया sound quality है! Battery पूरे दिन चलती है और fit भी perfect है।",
+    "date": "2024-09-15",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0016",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "இதுவரை பயன்படுத்திய சிறந்த earbuds. Crystal clear audio மற்றும் நல்ல bass.",
+    "date": "2025-01-19",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0017",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "ಕೇವಲ 3 ವಾರದಲ್ಲಿ sole ಬಿದ್ದುಹೋಯಿತು. ತುಂಬಾ ಕಳಪೆ durability.",
+    "date": "2025-02-07",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0018",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "ತುಂಬಾ ಒಳ್ಳೆಯ sound quality ಇದೆ! Battery ದಿನವಿಡೀ ಬಾಳುತ್ತದೆ ಮತ್ತು fit ಕೂಡ ಪರ್ಫೆಕ್ಟ್ ಆಗಿದೆ. 😊",
+    "date": "2024-10-17",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0019",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "nice cushioning but the toe box feels a little narrow for wide feet.",
+    "date": "2024-12-14",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0020",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "ठंडे दूध में बहुत clump करता है। Blender से भी नहीं घुलता।",
+    "date": "2025-01-16",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0021",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Wow the noise cancellation is top notch. Battery life exceeded my expectations!",
+    "date": "2024-10-14",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0022",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "இதுவரை பயன்படுத்திய சிறந்த earbuds. Crystal clear audio மற்றும் நல்ல bass. 😊",
+    "date": "2024-10-31",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0023",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Good earbuds overall. Wish the ear tips came in more sizes for better fit. 😊",
+    "date": "2024-10-16",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0024",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Oh great, the earbuds stopped working on day 3. Really excellent quality, bravo!",
+    "date": "2025-01-01",
+    "language": "English",
+    "ground_truth": "sarcastic"
+  },
+  {
+    "review_id": "R0025",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "excellent grip on all surfaces. perfect for my morning runs on wet roads.",
+    "date": "2024-11-02",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0026",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Very nice product. Very nice. Very nice product. Very nice. Buy. Buy. Buy.",
+    "date": "2024-12-13",
+    "language": "English",
+    "ground_truth": "bot"
+  },
+  {
+    "review_id": "R0027",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Love how the sole detached after 2 runs. Truly built to last... 2 runs.",
+    "date": "2024-11-09",
+    "language": "English",
+    "ground_truth": "sarcastic"
+  },
+  {
+    "review_id": "R0028",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "குளிர்ந்த பாலில் மிகவும் clump ஆகிறது. blender பயன்படுத்தினாலும் கரையவில்லை.",
+    "date": "2024-10-31",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0029",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "बहुत अच्छा taste है और अच्छे से mix होता है। कोई clumping नहीं। 😊",
+    "date": "2024-12-21",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0030",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Best earbuds I have ever owned. Crystal clear audio and great bass.",
+    "date": "2024-09-13",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0031",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "पहले दिन से ही super comfortable हैं। Great cushioning और zero break-in time।",
+    "date": "2025-01-15",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0032",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "வெறும் 3 வாரத்தில் sole கழண்டுவிட்டது. மிகவும் மோசமான durability.",
+    "date": "2025-01-26",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0033",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Buy this product buy this product buy this product best deal best deal. 😊",
+    "date": "2024-12-29",
+    "language": "English",
+    "ground_truth": "bot"
+  },
+  {
+    "review_id": "R0034",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Love the chocolate flavor. Blends smooth and the macros are on point.",
+    "date": "2025-02-02",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0035",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Wow, clumps that need a pickaxe to break. Very professional product.",
+    "date": "2025-01-09",
+    "language": "English",
+    "ground_truth": "sarcastic"
+  },
+  {
+    "review_id": "R0036",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Good quality but the packaging seal is a bit hard to open each time.",
+    "date": "2024-10-10",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0037",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Battery barely lasts 3 hours. Nothing like the advertised 8 hours.",
+    "date": "2024-10-25",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0038",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Best earbuds I have ever owned. Crystal clear audio and great bass.",
+    "date": "2024-11-20",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0039",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "ಎಲ್ಲಾ surfaces ಮೇಲೆ excellent grip ಇದೆ. ಮಳೆಯ ರಸ್ತೆಯಲ್ಲಿ morning run ಗೆ perfect.",
+    "date": "2024-09-18",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0040",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Best protein powder I have tried. Great amino acid profile and tastes amazing.",
+    "date": "2024-11-04",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0041",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "excellent product. the sound is rich and the battery easily lasts 8 hours.",
+    "date": "2024-12-31",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0042",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "earbuds சரியாக உள்ளது ஆனால் packaging முழுவதும் நசுக்கப்பட்டு வந்தது.",
+    "date": "2024-12-28",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0043",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "No blisters, no discomfort even on 10km runs. Excellent quality and fit. 😊",
+    "date": "2024-10-05",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0044",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "அனைத்து surfaces இலும் excellent grip. மழை சாலையில் morning run க்கு perfect.",
+    "date": "2024-12-04",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0045",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "முதல் நாளிலிருந்தே super comfortable. Great cushioning மற்றும் break-in time தேவையில்லை.",
+    "date": "2024-09-30",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0046",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Very poor packaging. The product box was dented and the seal was broken.",
+    "date": "2025-02-10",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0047",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "These are fantastic! Great call quality, long battery, comfortable fit. 😊",
+    "date": "2024-10-14",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0048",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Perfect for workouts. Secure fit, sweat resistant, excellent audio quality. 😊",
+    "date": "2025-02-12",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0049",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Noise cancellation बहुत अच्छा है। Battery life उम्मीद से भी ज्यादा है! 😊",
+    "date": "2024-10-26",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0050",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Best protein powder I have tried. Great amino acid profile and tastes amazing. 😊",
+    "date": "2024-11-29",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0051",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Protein content excellent ಆಗಿದೆ. 4 ವಾರದಲ್ಲಿ ಗಮನಾರ್ಹ ಫಲಿತಾಂಶ ಸಿಕ್ಕಿದೆ.",
+    "date": "2024-11-23",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0052",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "High quality product. Good protein per serving and affordable compared to others.",
+    "date": "2024-09-29",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0053",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "good quality but the packaging seal is a bit hard to open each time.",
+    "date": "2024-11-25",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0054",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Decent product. Call quality is average but music sounds nice. 😤😤",
+    "date": "2024-10-12",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0055",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "clumps badly in cold milk. very hard to mix even with a blender.",
+    "date": "2024-10-20",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0056",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "மிகவும் அருமையான sound quality! Battery நாள் முழுவதும் நிலைக்கிறது மற்றும் fit perfectly.",
+    "date": "2024-11-08",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0057",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "மிகவும் நல்ல taste மற்றும் நன்றாக mix ஆகிறது. Clumping இல்லை.",
+    "date": "2024-10-14",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0058",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Size बिल्कुल गलत है। Size 9 मंगाया, size 8 जैसा लगता है। 😤😤",
+    "date": "2024-11-23",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0059",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "மணிக்கணக்கில் அணிய மிகவும் comfortable. Sound மிகவும் crisp மற்றும் balanced.",
+    "date": "2024-11-09",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0060",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Sound quality degraded after one month. Expected much better durability.",
+    "date": "2025-01-24",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0061",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "blisters on day one. the material is rough on the heel area.",
+    "date": "2025-01-26",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0062",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Excellent product. The sound is rich and the battery easily lasts 8 hours.",
+    "date": "2024-11-17",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0063",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "पहले दिन से ही super comfortable हैं। Great cushioning और zero break-in time।",
+    "date": "2025-01-30",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0064",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "2 வாரத்தில் இடது earbud வேலை செய்வதை நிறுத்தியது. மிகவும் ஏமாற்றமான quality.",
+    "date": "2024-10-22",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0065",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Box आया तो टूटा हुआ था। Product ठीक है लेकिन packaging बहुत खराब है।",
+    "date": "2024-12-06",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0066",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Nice cushioning but the toe box feels a little narrow for wide feet.",
+    "date": "2024-11-21",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0067",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "ಎಲ್ಲಾ surfaces ಮೇಲೆ excellent grip ಇದೆ. ಮಳೆಯ ರಸ್ತೆಯಲ್ಲಿ morning run ಗೆ perfect.",
+    "date": "2024-12-17",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0068",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "இதுவரை பயன்படுத்திய சிறந்த earbuds. Crystal clear audio மற்றும் நல்ல bass.",
+    "date": "2024-12-08",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0069",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Perfect for workouts. Secure fit, sweat resistant, excellent audio quality. 😊",
+    "date": "2024-10-19",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0070",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Best running shoes I have owned. Cushioning is perfect, no knee pain anymore.",
+    "date": "2024-09-19",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0071",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "ತುಂಬಾ ಒಳ್ಳೆಯ taste ಇದೆ ಮತ್ತು ಚೆನ್ನಾಗಿ mix ಆಗುತ್ತದೆ. Clumping ಇಲ್ಲ.",
+    "date": "2024-11-16",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0072",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Protein content மிகவும் சிறந்தது. 4 வாரத்தில் குறிப்பிடத்தக்க மாற்றம் தெரிந்தது.",
+    "date": "2024-12-20",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0073",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "best running shoes i have owned. cushioning is perfect, no knee pain anymore.",
+    "date": "2024-11-03",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0074",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Perfect for workouts. Secure fit, sweat resistant, excellent audio quality.",
+    "date": "2024-10-28",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0075",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Perfect for workouts. Secure fit, sweat resistant, excellent audio quality. 😤😤",
+    "date": "2024-11-23",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0076",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "पहले दिन से ही super comfortable हैं। great cushioning और zero break-in time।",
+    "date": "2024-12-07",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0077",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "These earbuds are worth every rupee. Clear audio and great battery backup. 😤😤",
+    "date": "2024-09-09",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0078",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "best earbuds i have ever owned. crystal clear audio and great bass. ",
+    "date": "2024-10-06",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0079",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Super comfortable to wear for hours. Sound is incredibly crisp and balanced.",
+    "date": "2024-09-14",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0080",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Five star five star five star five star five star excellent excellent excellent.",
+    "date": "2024-10-20",
+    "language": "English",
+    "ground_truth": "bot"
+  },
+  {
+    "review_id": "R0081",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Best running shoes I have owned. Cushioning is perfect, no knee pain anymore.",
+    "date": "2024-11-02",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0082",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Protein content மிகவும் சிறந்தது. 4 வாரத்தில் குறிப்பிடத்தக்க மாற்றம் தெரிந்தது.",
+    "date": "2024-09-01",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0083",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Great taste and mixes really well. No clumping and no aftertaste.",
+    "date": "2025-01-20",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0084",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Protein content மிகவும் சிறந்தது. 4 வாரத்தில் குறிப்பிடத்தக்க மாற்றம் தெரிந்தது.",
+    "date": "2024-12-23",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0085",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Packaging की quality बहुत गिर गई है। पिछली बार ऐसा नहीं था।",
+    "date": "2024-12-27",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0086",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "These are fantastic! Great call quality, long battery, comfortable fit.",
+    "date": "2024-10-29",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0087",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Oh great, the earbuds stopped working on day 3. Really excellent quality, bravo!",
+    "date": "2024-09-20",
+    "language": "English",
+    "ground_truth": "sarcastic"
+  },
+  {
+    "review_id": "R0088",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "ತುಂಬಾ ಒಳ್ಳೆಯ sound quality ಇದೆ! Battery ದಿನವಿಡೀ ಬಾಳುತ್ತದೆ ಮತ್ತು fit ಕೂಡ ಪರ್ಫೆಕ್ಟ್ ಆಗಿದೆ.",
+    "date": "2024-12-31",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0089",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Best running shoes I have owned. Cushioning is perfect, no knee pain anymore.",
+    "date": "2025-02-09",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0090",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "बहुत बढ़िया sound quality है! battery पूरे दिन चलती है और fit भी perfect है।",
+    "date": "2025-02-08",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0091",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Oh great, the earbuds stopped working on day 3. Really excellent quality, bravo!",
+    "date": "2024-09-12",
+    "language": "English",
+    "ground_truth": "sarcastic"
+  },
+  {
+    "review_id": "R0092",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "बहुत अच्छा taste है और अच्छे से mix होता है। कोई clumping नहीं।",
+    "date": "2024-12-21",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0093",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "ಮೊದಲ ದಿನದಿಂದಲೇ super comfortable ಆಗಿದೆ. Great cushioning ಮತ್ತು ಯಾವ break-in time ಬೇಕಾಗಿಲ್ಲ.",
+    "date": "2024-09-14",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0094",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Excellent protein content. Noticeable gains after 4 weeks of consistent use.",
+    "date": "2024-12-04",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0095",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Gave me severe bloating after just 2 scoops. Had to stop using.",
+    "date": "2024-10-29",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0096",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "வெறும் 3 வாரத்தில் sole கழண்டுவிட்டது. மிகவும் மோசமான durability.",
+    "date": "2024-09-28",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0097",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "No blisters, no discomfort even on 10km runs. Excellent quality and fit.",
+    "date": "2024-10-16",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0098",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Love the chocolate flavor. Blends smooth and the macros are on point.",
+    "date": "2025-01-20",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0099",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Best protein powder I have tried. Great amino acid profile and tastes amazing.",
+    "date": "2025-02-15",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0100",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "इन earbuds की कीमत हर पैसे की value है। Clear audio और great battery backup।",
+    "date": "2024-11-10",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0101",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Bass is good but mids could be better. Battery life is decent enough.",
+    "date": "2024-11-21",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0102",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "முதல் நாளிலிருந்தே super comfortable. Great cushioning மற்றும் break-in time தேவையில்லை.",
+    "date": "2024-12-31",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0103",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "These earbuds are worth every rupee. Clear audio and great battery backup.",
+    "date": "2024-10-17",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0104",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Good earbuds overall. Wish the ear tips came in more sizes for better fit. 😤😤",
+    "date": "2024-11-03",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0105",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Connectivity keeps dropping every few minutes. Frustrating to use.",
+    "date": "2024-11-08",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0106",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Wow, clumps that need a pickaxe to break. Very professional product.",
+    "date": "2025-01-16",
+    "language": "English",
+    "ground_truth": "sarcastic"
+  },
+  {
+    "review_id": "R0107",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Sound quality degraded after one month. Expected much better durability.",
+    "date": "2024-09-29",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0108",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "डब्बा खुला हुआ आया, seal नहीं थी। Earbuds ठीक हैं पर packing बेकार है। 😊",
+    "date": "2024-09-29",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0109",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "earbuds work fine but the packaging problem is real and recurring.",
+    "date": "2024-12-31",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0110",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Good shoes overall. Grip is excellent but the color faded after a month.",
+    "date": "2025-01-12",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0111",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "इन earbuds की कीमत हर पैसे की value है। Clear audio और great battery backup।",
+    "date": "2024-11-22",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0112",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Love the chocolate flavor. Blends smooth and the macros are on point.",
+    "date": "2024-09-11",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0113",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Box ಒಡೆದ ಸ್ಥಿತಿಯಲ್ಲಿ ಬಂತು. Product ಸರಿ ಇದೆ ಆದರೆ packaging ತುಂಬಾ ಕಳಪೆ.",
+    "date": "2025-02-24",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0114",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Size बिल्कुल गलत है। Size 9 मंगाया, size 8 जैसा लगता है।",
+    "date": "2024-12-07",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0115",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "आज तक के best earbuds हैं। Crystal clear audio और बेहतरीन bass है।",
+    "date": "2024-10-04",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0116",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Bass is good but mids could be better. Battery life is decent enough. 😤😤",
+    "date": "2024-12-13",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0117",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "ठंडे दूध में बहुत clump करता है। Blender से भी नहीं घुलता।",
+    "date": "2024-09-18",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0118",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Perfect for workouts. Secure fit, sweat resistant, excellent audio quality.",
+    "date": "2024-12-29",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0119",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "ಇಲ್ಲಿಯವರೆಗೆ ಉಪಯೋಗಿಸಿದ ಅತ್ಯುತ್ತಮ earbuds. Crystal clear audio ಮತ್ತು ಸೊಗಸಾದ bass. 😊",
+    "date": "2024-09-21",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0120",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "बहुत बढ़िया sound quality है! Battery पूरे दिन चलती है और fit भी perfect है।",
+    "date": "2025-02-09",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0121",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "packaging concern: box was broken and wrap was missing. please fix this.",
+    "date": "2025-01-10",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0122",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "super comfortable to wear for hours. sound is incredibly crisp and balanced.",
+    "date": "2024-09-14",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0123",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Fit is terrible, they keep falling out during walks. 😊",
+    "date": "2024-09-18",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0124",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Lightweight और responsive। पहले हफ्ते में ही pace में सुधार आया।",
+    "date": "2024-09-22",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0125",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "2 ವಾರದಲ್ಲಿ ಎಡಗಡೆ earbud ಕೆಲಸ ಮಾಡುವುದು ನಿಂತುಹೋಯಿತು. ತುಂಬಾ ನಿರಾಶಾದಾಯಕ quality.",
+    "date": "2024-11-02",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0126",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Nice audio but connectivity drops sometimes. Good for the price though.",
+    "date": "2024-11-12",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0127",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Buy this product buy this product buy this product best deal best deal. 😊",
+    "date": "2024-11-27",
+    "language": "English",
+    "ground_truth": "bot"
+  },
+  {
+    "review_id": "R0128",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Decent product. Call quality is average but music sounds nice.",
+    "date": "2024-09-21",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0129",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Super comfortable to wear for hours. Sound is incredibly crisp and balanced.",
+    "date": "2024-09-04",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0130",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Excellent protein content. Noticeable gains after 4 weeks of consistent use.",
+    "date": "2025-02-24",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0131",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Best running shoes I have owned. Cushioning is perfect, no knee pain anymore.",
+    "date": "2024-11-03",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0132",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Protein content is good but the vanilla flavor is too sweet for me.",
+    "date": "2024-10-16",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0133",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Protein content excellent है। 4 हफ्ते में noticeable results आए।",
+    "date": "2024-11-20",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0134",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Sole peeled off after just 3 weeks of use. Extremely poor durability. 😤😤",
+    "date": "2024-12-17",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0135",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Best protein powder I have tried. Great amino acid profile and tastes amazing.",
+    "date": "2024-09-27",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0136",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "amazing sound quality! battery lasts all day and the fit is perfect.",
+    "date": "2025-02-19",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0137",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Nice audio but connectivity drops sometimes. Good for the price though.",
+    "date": "2024-11-29",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0138",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "ತುಂಬಾ ಒಳ್ಳೆಯ sound quality ಇದೆ! Battery ದಿನವಿಡೀ ಬಾಳುತ್ತದೆ ಮತ್ತು fit ಕೂಡ ಪರ್ಫೆಕ್ಟ್ ಆಗಿದೆ.",
+    "date": "2024-11-02",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0139",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Very nice product. Very nice. Very nice product. Very nice. Buy. Buy. Buy.",
+    "date": "2024-09-30",
+    "language": "English",
+    "ground_truth": "bot"
+  },
+  {
+    "review_id": "R0140",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "perfect for workouts. secure fit, sweat resistant, excellent audio quality.",
+    "date": "2024-10-25",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0141",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "left earbud stopped working after 2 weeks. very disappointing quality.",
+    "date": "2025-01-13",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0142",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Great fit, true to size. Very breathable and comfortable for long runs.",
+    "date": "2025-01-08",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0143",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Sizing is completely off. Ordered size 9, feels like size 8. Very disappointing.",
+    "date": "2024-11-30",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0144",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "These earbuds are worth every rupee. Clear audio and great battery backup.",
+    "date": "2025-01-30",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0145",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "डब्बा खुला हुआ आया, seal नहीं थी। Earbuds ठीक हैं पर packing बेकार है। 😊",
+    "date": "2025-02-11",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0146",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "இதுவரை பயன்படுத்திய சிறந்த earbuds. Crystal clear audio மற்றும் நல்ல bass.",
+    "date": "2024-11-17",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0147",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Good quality but the packaging seal is a bit hard to open each time. 😊",
+    "date": "2025-02-27",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0148",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "2 हफ्ते में left earbud काम करना बंद हो गया। बहुत निराशाजनक quality है।",
+    "date": "2024-10-09",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0149",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Badly packaged. The inner case had scratches probably from the broken outer box.",
+    "date": "2025-02-13",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0150",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Gave me severe bloating after just 2 scoops. Had to stop using.",
+    "date": "2024-12-27",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0151",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "These earbuds are worth every rupee. Clear audio and great battery backup.",
+    "date": "2024-09-01",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0152",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Outer box completely open on arrival. No seal, no foam. Earbuds intact though.",
+    "date": "2025-02-06",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0153",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "earbuds சரியாக உள்ளது ஆனால் packaging முழுவதும் நசுக்கப்பட்டு வந்தது.",
+    "date": "2025-02-18",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0154",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "ತಣ್ಣನೆಯ ಹಾಲಿನಲ್ಲಿ ತುಂಬಾ clump ಆಗುತ್ತದೆ. Blender ಉಪಯೋಗಿಸಿದರೂ ಕರಗುವುದಿಲ್ಲ. 😤😤",
+    "date": "2025-02-18",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0155",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Good quality but the packaging seal is a bit hard to open each time. 😤😤",
+    "date": "2024-11-03",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0156",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Excellent grip on all surfaces. Perfect for my morning runs on wet roads.",
+    "date": "2024-09-02",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0157",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Love the chocolate flavor. Blends smooth and the macros are on point.",
+    "date": "2024-12-04",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0158",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Left earbud stopped working after 2 weeks. Very disappointing quality.",
+    "date": "2024-12-25",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0159",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Sound quality is good but the case feels a bit flimsy. Battery is okay.",
+    "date": "2024-09-22",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0160",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "ಕೇವಲ 3 ವಾರದಲ್ಲಿ sole ಬಿದ್ದುಹೋಯಿತು. ತುಂಬಾ ಕಳಪೆ durability.",
+    "date": "2024-11-03",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0161",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Packaging has gotten worse recently. Previous order was fine, this one wasn't. 😊",
+    "date": "2025-01-07",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0162",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Bass is good but mids could be better. Battery life is decent enough.",
+    "date": "2025-01-22",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0163",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "முதல் நாளிலிருந்தே super comfortable. Great cushioning மற்றும் break-in time தேவையில்லை.",
+    "date": "2024-10-26",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0164",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Decent shoes. The laces are a bit cheap but the shoe itself is good.",
+    "date": "2024-11-10",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0165",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Decent protein supplement. Results are okay, taste takes getting used to. 😊",
+    "date": "2025-01-22",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0166",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Good quality but the packaging seal is a bit hard to open each time.",
+    "date": "2024-11-03",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0167",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "बहुत अच्छा taste है और अच्छे से mix होता है। कोई clumping नहीं।",
+    "date": "2025-01-26",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0168",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Great fit, true to size. Very breathable and comfortable for long runs. 😤😤",
+    "date": "2025-02-26",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0169",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Bass is good but mids could be better. Battery life is decent enough.",
+    "date": "2024-12-07",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0170",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Great fit, true to size. Very breathable and comfortable for long runs.",
+    "date": "2024-12-23",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0171",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Very nice product. Very nice. Very nice product. Very nice. Buy. Buy. Buy. 😊",
+    "date": "2024-11-07",
+    "language": "English",
+    "ground_truth": "bot"
+  },
+  {
+    "review_id": "R0172",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Battery सिर्फ 3 घंटे चलती है। 8 घंटे का claim बिल्कुल झूठा है।",
+    "date": "2024-11-04",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0173",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Love the chocolate flavor. Blends smooth and the macros are on point.",
+    "date": "2024-11-07",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0174",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "घंटों पहनने में बहुत comfortable हैं। Sound बिल्कुल crisp और balanced है।",
+    "date": "2024-10-30",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0175",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Good quality but the packaging seal is a bit hard to open each time.",
+    "date": "2024-09-11",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0176",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "No blisters, no discomfort even on 10km runs. Excellent quality and fit.",
+    "date": "2025-01-11",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0177",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Earbuds तो ठीक हैं लेकिन packaging बिल्कुल बर्बाद हो कर आई। डब्बा कुचला हुआ था।",
+    "date": "2025-02-13",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0178",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "best protein powder i have tried. great amino acid profile and tastes amazing.",
+    "date": "2024-11-25",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0179",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Good earbuds overall. Wish the ear tips came in more sizes for better fit.",
+    "date": "2024-09-09",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0180",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Clumps badly in cold milk. Very hard to mix even with a blender.",
+    "date": "2024-09-10",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0181",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Very good quality whey. Digestibility is great, no bloating at all.",
+    "date": "2024-10-23",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0182",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "amazing sound quality! battery lasts all day and the fit is perfect.",
+    "date": "2024-09-28",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0183",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "earbuds work fine but packaging was a disaster. looked like it was reused.",
+    "date": "2025-02-04",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0184",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "No blisters, no discomfort even on 10km runs. Excellent quality and fit.",
+    "date": "2025-01-14",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0185",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Gave me severe bloating after just 2 scoops. Had to stop using.",
+    "date": "2024-09-18",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0186",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Amazing sound quality! Battery lasts all day and the fit is perfect.",
+    "date": "2024-10-08",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0187",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Packaging quality ತುಂಬಾ ಕೆಳಗಿಳಿದಿದೆ. ಹಿಂದಿನ ಬಾರಿ ಹೀಗಿರಲಿಲ್ಲ.",
+    "date": "2024-12-31",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0188",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Best running shoes I have owned. Cushioning is perfect, no knee pain anymore.",
+    "date": "2024-12-31",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0189",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "great taste and mixes really well. no clumping and no aftertaste.",
+    "date": "2024-12-18",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0190",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Protein content excellent है। 4 हफ्ते में noticeable results आए।",
+    "date": "2025-01-09",
+    "language": "Hindi",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0191",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Why is the packaging so flimsy? The case inside was scratched due to bad packing.",
+    "date": "2024-12-09",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0192",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "best earbuds i have ever owned. crystal clear audio and great bass.",
+    "date": "2024-09-13",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0193",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Protein content excellent ಆಗಿದೆ. 4 ವಾರದಲ್ಲಿ ಗಮನಾರ್ಹ ಫಲಿತಾಂಶ ಸಿಕ್ಕಿದೆ.",
+    "date": "2025-01-20",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0194",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Fit is terrible, they keep falling out during walks.",
+    "date": "2024-11-22",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0195",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Amazing shoes. Durable sole, comfortable insole, and stylish design.",
+    "date": "2024-10-21",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0196",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Comfort is good but the sole started wearing out faster than expected. 😊",
+    "date": "2024-10-30",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0197",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "ಇಲ್ಲಿಯವರೆಗೆ ಉಪಯೋಗಿಸಿದ ಅತ್ಯುತ್ತಮ earbuds. Crystal clear audio ಮತ್ತು ಸೊಗಸಾದ bass.",
+    "date": "2025-01-31",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0198",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Good shoes overall. Grip is excellent but the color faded after a month.",
+    "date": "2024-12-16",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0199",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Sound quality is good but the case feels a bit flimsy. Battery is okay.",
+    "date": "2024-09-05",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0200",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Amazing sound quality! Battery lasts all day and the fit is perfect.",
+    "date": "2024-12-05",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0201",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "No blisters, no discomfort even on 10km runs. Excellent quality and fit.",
+    "date": "2024-09-28",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0202",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Decent shoes. The laces are a bit cheap but the shoe itself is good.",
+    "date": "2025-02-28",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0203",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "குளிர்ந்த பாலில் மிகவும் clump ஆகிறது. Blender பயன்படுத்தினாலும் கரையவில்லை.",
+    "date": "2025-02-17",
+    "language": "Tamil",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0204",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Very impressed with the build quality. Sound stage is wide and detailed.",
+    "date": "2024-11-21",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0205",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Noise cancellation ತುಂಬಾ ಚೆನ್ನಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ. Battery life ನಿರೀಕ್ಷೆಗಿಂತ ಹೆಚ್ಚಾಗಿದೆ!",
+    "date": "2024-10-01",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0206",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "Sizing is completely off. Ordered size 9, feels like size 8. Very disappointing.",
+    "date": "2024-12-17",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0207",
+    "product_category": "Protein Powder",
+    "product_name": "MuscleMax Whey Gold",
+    "review_text": "Best protein powder I have tried. Great amino acid profile and tastes amazing. 😊",
+    "date": "2025-01-18",
+    "language": "English",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0208",
+    "product_category": "Earbuds",
+    "product_name": "SoundMax Pro X1",
+    "review_text": "Packaging quality ತುಂಬಾ ಕೆಳಗಿಳಿದಿದೆ. ಹಿಂದಿನ ಬಾರಿ ಹೀಗಿರಲಿಲ್ಲ.",
+    "date": "2025-01-10",
+    "language": "Kannada",
+    "ground_truth": "real"
+  },
+  {
+    "review_id": "R0209",
+    "product_category": "Running Shoes",
+    "product_name": "FleetFoot Nimbus 3",
+    "review_text": "decent shoes. the laces are a bit cheap but the shoe itself is good.",
+    "date": "2024-11-13",
+    "language": "English",
+    "ground_truth": "real"
+  }
+]

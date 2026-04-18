@@ -1,0 +1,210 @@
+review_id,product_category,product_name,review_text,date,language,ground_truth
+R0001,Earbuds,SoundMax Pro X1,the box arrived dented and torn. product seems fine but packaging is poor.,2025-01-31,English,real
+R0002,Earbuds,SoundMax Pro X1,"Earbuds fine, packaging not fine. Box arrived squished and unsealed.",2025-01-28,English,real
+R0003,Running Shoes,FleetFoot Nimbus 3,Lightweight और responsive। पहले हफ्ते में ही pace में सुधार आया।,2024-12-28,Hindi,real
+R0004,Protein Powder,MuscleMax Whey Gold,Love the chocolate flavor. Blends smooth and the macros are on point.,2024-09-28,English,real
+R0005,Earbuds,SoundMax Pro X1,Best earbuds I have ever owned. Crystal clear audio and great bass.,2025-02-14,English,real
+R0006,Protein Powder,MuscleMax Whey Gold,Protein content excellent ಆಗಿದೆ. 4 ವಾರದಲ್ಲಿ ಗಮನಾರ್ಹ ಫಲಿತಾಂಶ ಸಿಕ್ಕಿದೆ.,2025-02-17,Kannada,real
+R0007,Running Shoes,FleetFoot Nimbus 3,"Sizing is completely off. Ordered size 9, feels like size 8. Very disappointing.",2025-01-28,English,real
+R0008,Running Shoes,FleetFoot Nimbus 3,ಎಲ್ಲಾ surfaces ಮೇಲೆ excellent grip ಇದೆ. ಮಳೆಯ ರಸ್ತೆಯಲ್ಲಿ morning run ಗೆ perfect.,2024-12-30,Kannada,real
+R0009,Protein Powder,MuscleMax Whey Gold,ತಣ್ಣನೆಯ ಹಾಲಿನಲ್ಲಿ ತುಂಬಾ clump ಆಗುತ್ತದೆ. Blender ಉಪಯೋಗಿಸಿದರೂ ಕರಗುವುದಿಲ್ಲ.,2024-10-15,Kannada,real
+R0010,Earbuds,SoundMax Pro X1,"These are fantastic! Great call quality, long battery, comfortable fit.",2024-12-28,English,real
+R0011,Earbuds,SoundMax Pro X1,"Packaging is a joke — box rattling, no foam protection. Earbuds luckily fine.",2024-11-06,English,real
+R0012,Running Shoes,FleetFoot Nimbus 3,Oh yes these are definitely running shoes. For running to return them.,2024-12-09,English,sarcastic
+R0013,Running Shoes,FleetFoot Nimbus 3,"Best running shoes I have owned. Cushioning is perfect, no knee pain anymore.",2025-01-19,English,real
+R0014,Earbuds,SoundMax Pro X1,best earbuds i have ever owned. crystal clear audio and great bass.,2024-10-06,English,real
+R0015,Earbuds,SoundMax Pro X1,बहुत बढ़िया sound quality है! Battery पूरे दिन चलती है और fit भी perfect है।,2024-09-15,Hindi,real
+R0016,Earbuds,SoundMax Pro X1,இதுவரை பயன்படுத்திய சிறந்த earbuds. Crystal clear audio மற்றும் நல்ல bass.,2025-01-19,Tamil,real
+R0017,Running Shoes,FleetFoot Nimbus 3,ಕೇವಲ 3 ವಾರದಲ್ಲಿ sole ಬಿದ್ದುಹೋಯಿತು. ತುಂಬಾ ಕಳಪೆ durability.,2025-02-07,Kannada,real
+R0018,Earbuds,SoundMax Pro X1,ತುಂಬಾ ಒಳ್ಳೆಯ sound quality ಇದೆ! Battery ದಿನವಿಡೀ ಬಾಳುತ್ತದೆ ಮತ್ತು fit ಕೂಡ ಪರ್ಫೆಕ್ಟ್ ಆಗಿದೆ. 😊,2024-10-17,Kannada,real
+R0019,Running Shoes,FleetFoot Nimbus 3,nice cushioning but the toe box feels a little narrow for wide feet.,2024-12-14,English,real
+R0020,Protein Powder,MuscleMax Whey Gold,ठंडे दूध में बहुत clump करता है। Blender से भी नहीं घुलता।,2025-01-16,Hindi,real
+R0021,Earbuds,SoundMax Pro X1,Wow the noise cancellation is top notch. Battery life exceeded my expectations!,2024-10-14,English,real
+R0022,Earbuds,SoundMax Pro X1,இதுவரை பயன்படுத்திய சிறந்த earbuds. Crystal clear audio மற்றும் நல்ல bass. 😊,2024-10-31,Tamil,real
+R0023,Earbuds,SoundMax Pro X1,Good earbuds overall. Wish the ear tips came in more sizes for better fit. 😊,2024-10-16,English,real
+R0024,Earbuds,SoundMax Pro X1,"Oh great, the earbuds stopped working on day 3. Really excellent quality, bravo!",2025-01-01,English,sarcastic
+R0025,Running Shoes,FleetFoot Nimbus 3,excellent grip on all surfaces. perfect for my morning runs on wet roads.,2024-11-02,English,real
+R0026,Running Shoes,FleetFoot Nimbus 3,Very nice product. Very nice. Very nice product. Very nice. Buy. Buy. Buy.,2024-12-13,English,bot
+R0027,Running Shoes,FleetFoot Nimbus 3,Love how the sole detached after 2 runs. Truly built to last... 2 runs.,2024-11-09,English,sarcastic
+R0028,Protein Powder,MuscleMax Whey Gold,குளிர்ந்த பாலில் மிகவும் clump ஆகிறது. blender பயன்படுத்தினாலும் கரையவில்லை.,2024-10-31,Tamil,real
+R0029,Protein Powder,MuscleMax Whey Gold,बहुत अच्छा taste है और अच्छे से mix होता है। कोई clumping नहीं। 😊,2024-12-21,Hindi,real
+R0030,Earbuds,SoundMax Pro X1,Best earbuds I have ever owned. Crystal clear audio and great bass.,2024-09-13,English,real
+R0031,Running Shoes,FleetFoot Nimbus 3,पहले दिन से ही super comfortable हैं। Great cushioning और zero break-in time।,2025-01-15,Hindi,real
+R0032,Running Shoes,FleetFoot Nimbus 3,வெறும் 3 வாரத்தில் sole கழண்டுவிட்டது. மிகவும் மோசமான durability.,2025-01-26,Tamil,real
+R0033,Running Shoes,FleetFoot Nimbus 3,Buy this product buy this product buy this product best deal best deal. 😊,2024-12-29,English,bot
+R0034,Protein Powder,MuscleMax Whey Gold,Love the chocolate flavor. Blends smooth and the macros are on point.,2025-02-02,English,real
+R0035,Protein Powder,MuscleMax Whey Gold,"Wow, clumps that need a pickaxe to break. Very professional product.",2025-01-09,English,sarcastic
+R0036,Protein Powder,MuscleMax Whey Gold,Good quality but the packaging seal is a bit hard to open each time.,2024-10-10,English,real
+R0037,Earbuds,SoundMax Pro X1,Battery barely lasts 3 hours. Nothing like the advertised 8 hours.,2024-10-25,English,real
+R0038,Earbuds,SoundMax Pro X1,Best earbuds I have ever owned. Crystal clear audio and great bass.,2024-11-20,English,real
+R0039,Running Shoes,FleetFoot Nimbus 3,ಎಲ್ಲಾ surfaces ಮೇಲೆ excellent grip ಇದೆ. ಮಳೆಯ ರಸ್ತೆಯಲ್ಲಿ morning run ಗೆ perfect.,2024-09-18,Kannada,real
+R0040,Protein Powder,MuscleMax Whey Gold,Best protein powder I have tried. Great amino acid profile and tastes amazing.,2024-11-04,English,real
+R0041,Earbuds,SoundMax Pro X1,excellent product. the sound is rich and the battery easily lasts 8 hours.,2024-12-31,English,real
+R0042,Earbuds,SoundMax Pro X1,earbuds சரியாக உள்ளது ஆனால் packaging முழுவதும் நசுக்கப்பட்டு வந்தது.,2024-12-28,Tamil,real
+R0043,Running Shoes,FleetFoot Nimbus 3,"No blisters, no discomfort even on 10km runs. Excellent quality and fit. 😊",2024-10-05,English,real
+R0044,Running Shoes,FleetFoot Nimbus 3,அனைத்து surfaces இலும் excellent grip. மழை சாலையில் morning run க்கு perfect.,2024-12-04,Tamil,real
+R0045,Running Shoes,FleetFoot Nimbus 3,முதல் நாளிலிருந்தே super comfortable. Great cushioning மற்றும் break-in time தேவையில்லை.,2024-09-30,Tamil,real
+R0046,Earbuds,SoundMax Pro X1,Very poor packaging. The product box was dented and the seal was broken.,2025-02-10,English,real
+R0047,Earbuds,SoundMax Pro X1,"These are fantastic! Great call quality, long battery, comfortable fit. 😊",2024-10-14,English,real
+R0048,Earbuds,SoundMax Pro X1,"Perfect for workouts. Secure fit, sweat resistant, excellent audio quality. 😊",2025-02-12,English,real
+R0049,Earbuds,SoundMax Pro X1,Noise cancellation बहुत अच्छा है। Battery life उम्मीद से भी ज्यादा है! 😊,2024-10-26,Hindi,real
+R0050,Protein Powder,MuscleMax Whey Gold,Best protein powder I have tried. Great amino acid profile and tastes amazing. 😊,2024-11-29,English,real
+R0051,Protein Powder,MuscleMax Whey Gold,Protein content excellent ಆಗಿದೆ. 4 ವಾರದಲ್ಲಿ ಗಮನಾರ್ಹ ಫಲಿತಾಂಶ ಸಿಕ್ಕಿದೆ.,2024-11-23,Kannada,real
+R0052,Protein Powder,MuscleMax Whey Gold,High quality product. Good protein per serving and affordable compared to others.,2024-09-29,English,real
+R0053,Protein Powder,MuscleMax Whey Gold,good quality but the packaging seal is a bit hard to open each time.,2024-11-25,English,real
+R0054,Earbuds,SoundMax Pro X1,Decent product. Call quality is average but music sounds nice. 😤😤,2024-10-12,English,real
+R0055,Protein Powder,MuscleMax Whey Gold,clumps badly in cold milk. very hard to mix even with a blender.,2024-10-20,English,real
+R0056,Earbuds,SoundMax Pro X1,மிகவும் அருமையான sound quality! Battery நாள் முழுவதும் நிலைக்கிறது மற்றும் fit perfectly.,2024-11-08,Tamil,real
+R0057,Protein Powder,MuscleMax Whey Gold,மிகவும் நல்ல taste மற்றும் நன்றாக mix ஆகிறது. Clumping இல்லை.,2024-10-14,Tamil,real
+R0058,Running Shoes,FleetFoot Nimbus 3,"Size बिल्कुल गलत है। Size 9 मंगाया, size 8 जैसा लगता है। 😤😤",2024-11-23,Hindi,real
+R0059,Earbuds,SoundMax Pro X1,மணிக்கணக்கில் அணிய மிகவும் comfortable. Sound மிகவும் crisp மற்றும் balanced.,2024-11-09,Tamil,real
+R0060,Earbuds,SoundMax Pro X1,Sound quality degraded after one month. Expected much better durability.,2025-01-24,English,real
+R0061,Running Shoes,FleetFoot Nimbus 3,blisters on day one. the material is rough on the heel area.,2025-01-26,English,real
+R0062,Earbuds,SoundMax Pro X1,Excellent product. The sound is rich and the battery easily lasts 8 hours.,2024-11-17,English,real
+R0063,Running Shoes,FleetFoot Nimbus 3,पहले दिन से ही super comfortable हैं। Great cushioning और zero break-in time।,2025-01-30,Hindi,real
+R0064,Earbuds,SoundMax Pro X1,2 வாரத்தில் இடது earbud வேலை செய்வதை நிறுத்தியது. மிகவும் ஏமாற்றமான quality.,2024-10-22,Tamil,real
+R0065,Earbuds,SoundMax Pro X1,Box आया तो टूटा हुआ था। Product ठीक है लेकिन packaging बहुत खराब है।,2024-12-06,Hindi,real
+R0066,Running Shoes,FleetFoot Nimbus 3,Nice cushioning but the toe box feels a little narrow for wide feet.,2024-11-21,English,real
+R0067,Running Shoes,FleetFoot Nimbus 3,ಎಲ್ಲಾ surfaces ಮೇಲೆ excellent grip ಇದೆ. ಮಳೆಯ ರಸ್ತೆಯಲ್ಲಿ morning run ಗೆ perfect.,2024-12-17,Kannada,real
+R0068,Earbuds,SoundMax Pro X1,இதுவரை பயன்படுத்திய சிறந்த earbuds. Crystal clear audio மற்றும் நல்ல bass.,2024-12-08,Tamil,real
+R0069,Earbuds,SoundMax Pro X1,"Perfect for workouts. Secure fit, sweat resistant, excellent audio quality. 😊",2024-10-19,English,real
+R0070,Running Shoes,FleetFoot Nimbus 3,"Best running shoes I have owned. Cushioning is perfect, no knee pain anymore.",2024-09-19,English,real
+R0071,Protein Powder,MuscleMax Whey Gold,ತುಂಬಾ ಒಳ್ಳೆಯ taste ಇದೆ ಮತ್ತು ಚೆನ್ನಾಗಿ mix ಆಗುತ್ತದೆ. Clumping ಇಲ್ಲ.,2024-11-16,Kannada,real
+R0072,Protein Powder,MuscleMax Whey Gold,Protein content மிகவும் சிறந்தது. 4 வாரத்தில் குறிப்பிடத்தக்க மாற்றம் தெரிந்தது.,2024-12-20,Tamil,real
+R0073,Running Shoes,FleetFoot Nimbus 3,"best running shoes i have owned. cushioning is perfect, no knee pain anymore.",2024-11-03,English,real
+R0074,Earbuds,SoundMax Pro X1,"Perfect for workouts. Secure fit, sweat resistant, excellent audio quality.",2024-10-28,English,real
+R0075,Earbuds,SoundMax Pro X1,"Perfect for workouts. Secure fit, sweat resistant, excellent audio quality. 😤😤",2024-11-23,English,real
+R0076,Running Shoes,FleetFoot Nimbus 3,पहले दिन से ही super comfortable हैं। great cushioning और zero break-in time।,2024-12-07,Hindi,real
+R0077,Earbuds,SoundMax Pro X1,These earbuds are worth every rupee. Clear audio and great battery backup. 😤😤,2024-09-09,English,real
+R0078,Earbuds,SoundMax Pro X1,best earbuds i have ever owned. crystal clear audio and great bass. ,2024-10-06,English,real
+R0079,Earbuds,SoundMax Pro X1,Super comfortable to wear for hours. Sound is incredibly crisp and balanced.,2024-09-14,English,real
+R0080,Earbuds,SoundMax Pro X1,Five star five star five star five star five star excellent excellent excellent.,2024-10-20,English,bot
+R0081,Running Shoes,FleetFoot Nimbus 3,"Best running shoes I have owned. Cushioning is perfect, no knee pain anymore.",2024-11-02,English,real
+R0082,Protein Powder,MuscleMax Whey Gold,Protein content மிகவும் சிறந்தது. 4 வாரத்தில் குறிப்பிடத்தக்க மாற்றம் தெரிந்தது.,2024-09-01,Tamil,real
+R0083,Protein Powder,MuscleMax Whey Gold,Great taste and mixes really well. No clumping and no aftertaste.,2025-01-20,English,real
+R0084,Protein Powder,MuscleMax Whey Gold,Protein content மிகவும் சிறந்தது. 4 வாரத்தில் குறிப்பிடத்தக்க மாற்றம் தெரிந்தது.,2024-12-23,Tamil,real
+R0085,Earbuds,SoundMax Pro X1,Packaging की quality बहुत गिर गई है। पिछली बार ऐसा नहीं था।,2024-12-27,Hindi,real
+R0086,Earbuds,SoundMax Pro X1,"These are fantastic! Great call quality, long battery, comfortable fit.",2024-10-29,English,real
+R0087,Earbuds,SoundMax Pro X1,"Oh great, the earbuds stopped working on day 3. Really excellent quality, bravo!",2024-09-20,English,sarcastic
+R0088,Earbuds,SoundMax Pro X1,ತುಂಬಾ ಒಳ್ಳೆಯ sound quality ಇದೆ! Battery ದಿನವಿಡೀ ಬಾಳುತ್ತದೆ ಮತ್ತು fit ಕೂಡ ಪರ್ಫೆಕ್ಟ್ ಆಗಿದೆ.,2024-12-31,Kannada,real
+R0089,Running Shoes,FleetFoot Nimbus 3,"Best running shoes I have owned. Cushioning is perfect, no knee pain anymore.",2025-02-09,English,real
+R0090,Earbuds,SoundMax Pro X1,बहुत बढ़िया sound quality है! battery पूरे दिन चलती है और fit भी perfect है।,2025-02-08,Hindi,real
+R0091,Earbuds,SoundMax Pro X1,"Oh great, the earbuds stopped working on day 3. Really excellent quality, bravo!",2024-09-12,English,sarcastic
+R0092,Protein Powder,MuscleMax Whey Gold,बहुत अच्छा taste है और अच्छे से mix होता है। कोई clumping नहीं।,2024-12-21,Hindi,real
+R0093,Running Shoes,FleetFoot Nimbus 3,ಮೊದಲ ದಿನದಿಂದಲೇ super comfortable ಆಗಿದೆ. Great cushioning ಮತ್ತು ಯಾವ break-in time ಬೇಕಾಗಿಲ್ಲ.,2024-09-14,Kannada,real
+R0094,Protein Powder,MuscleMax Whey Gold,Excellent protein content. Noticeable gains after 4 weeks of consistent use.,2024-12-04,English,real
+R0095,Protein Powder,MuscleMax Whey Gold,Gave me severe bloating after just 2 scoops. Had to stop using.,2024-10-29,English,real
+R0096,Running Shoes,FleetFoot Nimbus 3,வெறும் 3 வாரத்தில் sole கழண்டுவிட்டது. மிகவும் மோசமான durability.,2024-09-28,Tamil,real
+R0097,Running Shoes,FleetFoot Nimbus 3,"No blisters, no discomfort even on 10km runs. Excellent quality and fit.",2024-10-16,English,real
+R0098,Protein Powder,MuscleMax Whey Gold,Love the chocolate flavor. Blends smooth and the macros are on point.,2025-01-20,English,real
+R0099,Protein Powder,MuscleMax Whey Gold,Best protein powder I have tried. Great amino acid profile and tastes amazing.,2025-02-15,English,real
+R0100,Earbuds,SoundMax Pro X1,इन earbuds की कीमत हर पैसे की value है। Clear audio और great battery backup।,2024-11-10,Hindi,real
+R0101,Earbuds,SoundMax Pro X1,Bass is good but mids could be better. Battery life is decent enough.,2024-11-21,English,real
+R0102,Running Shoes,FleetFoot Nimbus 3,முதல் நாளிலிருந்தே super comfortable. Great cushioning மற்றும் break-in time தேவையில்லை.,2024-12-31,Tamil,real
+R0103,Earbuds,SoundMax Pro X1,These earbuds are worth every rupee. Clear audio and great battery backup.,2024-10-17,English,real
+R0104,Earbuds,SoundMax Pro X1,Good earbuds overall. Wish the ear tips came in more sizes for better fit. 😤😤,2024-11-03,English,real
+R0105,Earbuds,SoundMax Pro X1,Connectivity keeps dropping every few minutes. Frustrating to use.,2024-11-08,English,real
+R0106,Protein Powder,MuscleMax Whey Gold,"Wow, clumps that need a pickaxe to break. Very professional product.",2025-01-16,English,sarcastic
+R0107,Earbuds,SoundMax Pro X1,Sound quality degraded after one month. Expected much better durability.,2024-09-29,English,real
+R0108,Earbuds,SoundMax Pro X1,"डब्बा खुला हुआ आया, seal नहीं थी। Earbuds ठीक हैं पर packing बेकार है। 😊",2024-09-29,Hindi,real
+R0109,Earbuds,SoundMax Pro X1,earbuds work fine but the packaging problem is real and recurring.,2024-12-31,English,real
+R0110,Running Shoes,FleetFoot Nimbus 3,Good shoes overall. Grip is excellent but the color faded after a month.,2025-01-12,English,real
+R0111,Earbuds,SoundMax Pro X1,इन earbuds की कीमत हर पैसे की value है। Clear audio और great battery backup।,2024-11-22,Hindi,real
+R0112,Protein Powder,MuscleMax Whey Gold,Love the chocolate flavor. Blends smooth and the macros are on point.,2024-09-11,English,real
+R0113,Earbuds,SoundMax Pro X1,Box ಒಡೆದ ಸ್ಥಿತಿಯಲ್ಲಿ ಬಂತು. Product ಸರಿ ಇದೆ ಆದರೆ packaging ತುಂಬಾ ಕಳಪೆ.,2025-02-24,Kannada,real
+R0114,Running Shoes,FleetFoot Nimbus 3,"Size बिल्कुल गलत है। Size 9 मंगाया, size 8 जैसा लगता है।",2024-12-07,Hindi,real
+R0115,Earbuds,SoundMax Pro X1,आज तक के best earbuds हैं। Crystal clear audio और बेहतरीन bass है।,2024-10-04,Hindi,real
+R0116,Earbuds,SoundMax Pro X1,Bass is good but mids could be better. Battery life is decent enough. 😤😤,2024-12-13,English,real
+R0117,Protein Powder,MuscleMax Whey Gold,ठंडे दूध में बहुत clump करता है। Blender से भी नहीं घुलता।,2024-09-18,Hindi,real
+R0118,Earbuds,SoundMax Pro X1,"Perfect for workouts. Secure fit, sweat resistant, excellent audio quality.",2024-12-29,English,real
+R0119,Earbuds,SoundMax Pro X1,ಇಲ್ಲಿಯವರೆಗೆ ಉಪಯೋಗಿಸಿದ ಅತ್ಯುತ್ತಮ earbuds. Crystal clear audio ಮತ್ತು ಸೊಗಸಾದ bass. 😊,2024-09-21,Kannada,real
+R0120,Earbuds,SoundMax Pro X1,बहुत बढ़िया sound quality है! Battery पूरे दिन चलती है और fit भी perfect है।,2025-02-09,Hindi,real
+R0121,Earbuds,SoundMax Pro X1,packaging concern: box was broken and wrap was missing. please fix this.,2025-01-10,English,real
+R0122,Earbuds,SoundMax Pro X1,super comfortable to wear for hours. sound is incredibly crisp and balanced.,2024-09-14,English,real
+R0123,Earbuds,SoundMax Pro X1,"Fit is terrible, they keep falling out during walks. 😊",2024-09-18,English,real
+R0124,Running Shoes,FleetFoot Nimbus 3,Lightweight और responsive। पहले हफ्ते में ही pace में सुधार आया।,2024-09-22,Hindi,real
+R0125,Earbuds,SoundMax Pro X1,2 ವಾರದಲ್ಲಿ ಎಡಗಡೆ earbud ಕೆಲಸ ಮಾಡುವುದು ನಿಂತುಹೋಯಿತು. ತುಂಬಾ ನಿರಾಶಾದಾಯಕ quality.,2024-11-02,Kannada,real
+R0126,Earbuds,SoundMax Pro X1,Nice audio but connectivity drops sometimes. Good for the price though.,2024-11-12,English,real
+R0127,Earbuds,SoundMax Pro X1,Buy this product buy this product buy this product best deal best deal. 😊,2024-11-27,English,bot
+R0128,Earbuds,SoundMax Pro X1,Decent product. Call quality is average but music sounds nice.,2024-09-21,English,real
+R0129,Earbuds,SoundMax Pro X1,Super comfortable to wear for hours. Sound is incredibly crisp and balanced.,2024-09-04,English,real
+R0130,Protein Powder,MuscleMax Whey Gold,Excellent protein content. Noticeable gains after 4 weeks of consistent use.,2025-02-24,English,real
+R0131,Running Shoes,FleetFoot Nimbus 3,"Best running shoes I have owned. Cushioning is perfect, no knee pain anymore.",2024-11-03,English,real
+R0132,Protein Powder,MuscleMax Whey Gold,Protein content is good but the vanilla flavor is too sweet for me.,2024-10-16,English,real
+R0133,Protein Powder,MuscleMax Whey Gold,Protein content excellent है। 4 हफ्ते में noticeable results आए।,2024-11-20,Hindi,real
+R0134,Running Shoes,FleetFoot Nimbus 3,Sole peeled off after just 3 weeks of use. Extremely poor durability. 😤😤,2024-12-17,English,real
+R0135,Protein Powder,MuscleMax Whey Gold,Best protein powder I have tried. Great amino acid profile and tastes amazing.,2024-09-27,English,real
+R0136,Earbuds,SoundMax Pro X1,amazing sound quality! battery lasts all day and the fit is perfect.,2025-02-19,English,real
+R0137,Earbuds,SoundMax Pro X1,Nice audio but connectivity drops sometimes. Good for the price though.,2024-11-29,English,real
+R0138,Earbuds,SoundMax Pro X1,ತುಂಬಾ ಒಳ್ಳೆಯ sound quality ಇದೆ! Battery ದಿನವಿಡೀ ಬಾಳುತ್ತದೆ ಮತ್ತು fit ಕೂಡ ಪರ್ಫೆಕ್ಟ್ ಆಗಿದೆ.,2024-11-02,Kannada,real
+R0139,Protein Powder,MuscleMax Whey Gold,Very nice product. Very nice. Very nice product. Very nice. Buy. Buy. Buy.,2024-09-30,English,bot
+R0140,Earbuds,SoundMax Pro X1,"perfect for workouts. secure fit, sweat resistant, excellent audio quality.",2024-10-25,English,real
+R0141,Earbuds,SoundMax Pro X1,left earbud stopped working after 2 weeks. very disappointing quality.,2025-01-13,English,real
+R0142,Running Shoes,FleetFoot Nimbus 3,"Great fit, true to size. Very breathable and comfortable for long runs.",2025-01-08,English,real
+R0143,Running Shoes,FleetFoot Nimbus 3,"Sizing is completely off. Ordered size 9, feels like size 8. Very disappointing.",2024-11-30,English,real
+R0144,Earbuds,SoundMax Pro X1,These earbuds are worth every rupee. Clear audio and great battery backup.,2025-01-30,English,real
+R0145,Earbuds,SoundMax Pro X1,"डब्बा खुला हुआ आया, seal नहीं थी। Earbuds ठीक हैं पर packing बेकार है। 😊",2025-02-11,Hindi,real
+R0146,Earbuds,SoundMax Pro X1,இதுவரை பயன்படுத்திய சிறந்த earbuds. Crystal clear audio மற்றும் நல்ல bass.,2024-11-17,Tamil,real
+R0147,Protein Powder,MuscleMax Whey Gold,Good quality but the packaging seal is a bit hard to open each time. 😊,2025-02-27,English,real
+R0148,Earbuds,SoundMax Pro X1,2 हफ्ते में left earbud काम करना बंद हो गया। बहुत निराशाजनक quality है।,2024-10-09,Hindi,real
+R0149,Earbuds,SoundMax Pro X1,Badly packaged. The inner case had scratches probably from the broken outer box.,2025-02-13,English,real
+R0150,Protein Powder,MuscleMax Whey Gold,Gave me severe bloating after just 2 scoops. Had to stop using.,2024-12-27,English,real
+R0151,Earbuds,SoundMax Pro X1,These earbuds are worth every rupee. Clear audio and great battery backup.,2024-09-01,English,real
+R0152,Earbuds,SoundMax Pro X1,"Outer box completely open on arrival. No seal, no foam. Earbuds intact though.",2025-02-06,English,real
+R0153,Earbuds,SoundMax Pro X1,earbuds சரியாக உள்ளது ஆனால் packaging முழுவதும் நசுக்கப்பட்டு வந்தது.,2025-02-18,Tamil,real
+R0154,Protein Powder,MuscleMax Whey Gold,ತಣ್ಣನೆಯ ಹಾಲಿನಲ್ಲಿ ತುಂಬಾ clump ಆಗುತ್ತದೆ. Blender ಉಪಯೋಗಿಸಿದರೂ ಕರಗುವುದಿಲ್ಲ. 😤😤,2025-02-18,Kannada,real
+R0155,Protein Powder,MuscleMax Whey Gold,Good quality but the packaging seal is a bit hard to open each time. 😤😤,2024-11-03,English,real
+R0156,Running Shoes,FleetFoot Nimbus 3,Excellent grip on all surfaces. Perfect for my morning runs on wet roads.,2024-09-02,English,real
+R0157,Protein Powder,MuscleMax Whey Gold,Love the chocolate flavor. Blends smooth and the macros are on point.,2024-12-04,English,real
+R0158,Earbuds,SoundMax Pro X1,Left earbud stopped working after 2 weeks. Very disappointing quality.,2024-12-25,English,real
+R0159,Earbuds,SoundMax Pro X1,Sound quality is good but the case feels a bit flimsy. Battery is okay.,2024-09-22,English,real
+R0160,Running Shoes,FleetFoot Nimbus 3,ಕೇವಲ 3 ವಾರದಲ್ಲಿ sole ಬಿದ್ದುಹೋಯಿತು. ತುಂಬಾ ಕಳಪೆ durability.,2024-11-03,Kannada,real
+R0161,Earbuds,SoundMax Pro X1,"Packaging has gotten worse recently. Previous order was fine, this one wasn't. 😊",2025-01-07,English,real
+R0162,Earbuds,SoundMax Pro X1,Bass is good but mids could be better. Battery life is decent enough.,2025-01-22,English,real
+R0163,Running Shoes,FleetFoot Nimbus 3,முதல் நாளிலிருந்தே super comfortable. Great cushioning மற்றும் break-in time தேவையில்லை.,2024-10-26,Tamil,real
+R0164,Running Shoes,FleetFoot Nimbus 3,Decent shoes. The laces are a bit cheap but the shoe itself is good.,2024-11-10,English,real
+R0165,Protein Powder,MuscleMax Whey Gold,"Decent protein supplement. Results are okay, taste takes getting used to. 😊",2025-01-22,English,real
+R0166,Protein Powder,MuscleMax Whey Gold,Good quality but the packaging seal is a bit hard to open each time.,2024-11-03,English,real
+R0167,Protein Powder,MuscleMax Whey Gold,बहुत अच्छा taste है और अच्छे से mix होता है। कोई clumping नहीं।,2025-01-26,Hindi,real
+R0168,Running Shoes,FleetFoot Nimbus 3,"Great fit, true to size. Very breathable and comfortable for long runs. 😤😤",2025-02-26,English,real
+R0169,Earbuds,SoundMax Pro X1,Bass is good but mids could be better. Battery life is decent enough.,2024-12-07,English,real
+R0170,Running Shoes,FleetFoot Nimbus 3,"Great fit, true to size. Very breathable and comfortable for long runs.",2024-12-23,English,real
+R0171,Protein Powder,MuscleMax Whey Gold,Very nice product. Very nice. Very nice product. Very nice. Buy. Buy. Buy. 😊,2024-11-07,English,bot
+R0172,Earbuds,SoundMax Pro X1,Battery सिर्फ 3 घंटे चलती है। 8 घंटे का claim बिल्कुल झूठा है।,2024-11-04,Hindi,real
+R0173,Protein Powder,MuscleMax Whey Gold,Love the chocolate flavor. Blends smooth and the macros are on point.,2024-11-07,English,real
+R0174,Earbuds,SoundMax Pro X1,घंटों पहनने में बहुत comfortable हैं। Sound बिल्कुल crisp और balanced है।,2024-10-30,Hindi,real
+R0175,Protein Powder,MuscleMax Whey Gold,Good quality but the packaging seal is a bit hard to open each time.,2024-09-11,English,real
+R0176,Running Shoes,FleetFoot Nimbus 3,"No blisters, no discomfort even on 10km runs. Excellent quality and fit.",2025-01-11,English,real
+R0177,Earbuds,SoundMax Pro X1,Earbuds तो ठीक हैं लेकिन packaging बिल्कुल बर्बाद हो कर आई। डब्बा कुचला हुआ था।,2025-02-13,Hindi,real
+R0178,Protein Powder,MuscleMax Whey Gold,best protein powder i have tried. great amino acid profile and tastes amazing.,2024-11-25,English,real
+R0179,Earbuds,SoundMax Pro X1,Good earbuds overall. Wish the ear tips came in more sizes for better fit.,2024-09-09,English,real
+R0180,Protein Powder,MuscleMax Whey Gold,Clumps badly in cold milk. Very hard to mix even with a blender.,2024-09-10,English,real
+R0181,Protein Powder,MuscleMax Whey Gold,"Very good quality whey. Digestibility is great, no bloating at all.",2024-10-23,English,real
+R0182,Earbuds,SoundMax Pro X1,amazing sound quality! battery lasts all day and the fit is perfect.,2024-09-28,English,real
+R0183,Earbuds,SoundMax Pro X1,earbuds work fine but packaging was a disaster. looked like it was reused.,2025-02-04,English,real
+R0184,Running Shoes,FleetFoot Nimbus 3,"No blisters, no discomfort even on 10km runs. Excellent quality and fit.",2025-01-14,English,real
+R0185,Protein Powder,MuscleMax Whey Gold,Gave me severe bloating after just 2 scoops. Had to stop using.,2024-09-18,English,real
+R0186,Earbuds,SoundMax Pro X1,Amazing sound quality! Battery lasts all day and the fit is perfect.,2024-10-08,English,real
+R0187,Earbuds,SoundMax Pro X1,Packaging quality ತುಂಬಾ ಕೆಳಗಿಳಿದಿದೆ. ಹಿಂದಿನ ಬಾರಿ ಹೀಗಿರಲಿಲ್ಲ.,2024-12-31,Kannada,real
+R0188,Running Shoes,FleetFoot Nimbus 3,"Best running shoes I have owned. Cushioning is perfect, no knee pain anymore.",2024-12-31,English,real
+R0189,Protein Powder,MuscleMax Whey Gold,great taste and mixes really well. no clumping and no aftertaste.,2024-12-18,English,real
+R0190,Protein Powder,MuscleMax Whey Gold,Protein content excellent है। 4 हफ्ते में noticeable results आए।,2025-01-09,Hindi,real
+R0191,Earbuds,SoundMax Pro X1,Why is the packaging so flimsy? The case inside was scratched due to bad packing.,2024-12-09,English,real
+R0192,Earbuds,SoundMax Pro X1,best earbuds i have ever owned. crystal clear audio and great bass.,2024-09-13,English,real
+R0193,Protein Powder,MuscleMax Whey Gold,Protein content excellent ಆಗಿದೆ. 4 ವಾರದಲ್ಲಿ ಗಮನಾರ್ಹ ಫಲಿತಾಂಶ ಸಿಕ್ಕಿದೆ.,2025-01-20,Kannada,real
+R0194,Earbuds,SoundMax Pro X1,"Fit is terrible, they keep falling out during walks.",2024-11-22,English,real
+R0195,Running Shoes,FleetFoot Nimbus 3,"Amazing shoes. Durable sole, comfortable insole, and stylish design.",2024-10-21,English,real
+R0196,Running Shoes,FleetFoot Nimbus 3,Comfort is good but the sole started wearing out faster than expected. 😊,2024-10-30,English,real
+R0197,Earbuds,SoundMax Pro X1,ಇಲ್ಲಿಯವರೆಗೆ ಉಪಯೋಗಿಸಿದ ಅತ್ಯುತ್ತಮ earbuds. Crystal clear audio ಮತ್ತು ಸೊಗಸಾದ bass.,2025-01-31,Kannada,real
+R0198,Running Shoes,FleetFoot Nimbus 3,Good shoes overall. Grip is excellent but the color faded after a month.,2024-12-16,English,real
+R0199,Earbuds,SoundMax Pro X1,Sound quality is good but the case feels a bit flimsy. Battery is okay.,2024-09-05,English,real
+R0200,Earbuds,SoundMax Pro X1,Amazing sound quality! Battery lasts all day and the fit is perfect.,2024-12-05,English,real
+R0201,Running Shoes,FleetFoot Nimbus 3,"No blisters, no discomfort even on 10km runs. Excellent quality and fit.",2024-09-28,English,real
+R0202,Running Shoes,FleetFoot Nimbus 3,Decent shoes. The laces are a bit cheap but the shoe itself is good.,2025-02-28,English,real
+R0203,Protein Powder,MuscleMax Whey Gold,குளிர்ந்த பாலில் மிகவும் clump ஆகிறது. Blender பயன்படுத்தினாலும் கரையவில்லை.,2025-02-17,Tamil,real
+R0204,Earbuds,SoundMax Pro X1,Very impressed with the build quality. Sound stage is wide and detailed.,2024-11-21,English,real
+R0205,Earbuds,SoundMax Pro X1,Noise cancellation ತುಂಬಾ ಚೆನ್ನಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ. Battery life ನಿರೀಕ್ಷೆಗಿಂತ ಹೆಚ್ಚಾಗಿದೆ!,2024-10-01,Kannada,real
+R0206,Running Shoes,FleetFoot Nimbus 3,"Sizing is completely off. Ordered size 9, feels like size 8. Very disappointing.",2024-12-17,English,real
+R0207,Protein Powder,MuscleMax Whey Gold,Best protein powder I have tried. Great amino acid profile and tastes amazing. 😊,2025-01-18,English,real
+R0208,Earbuds,SoundMax Pro X1,Packaging quality ತುಂಬಾ ಕೆಳಗಿಳಿದಿದೆ. ಹಿಂದಿನ ಬಾರಿ ಹೀಗಿರಲಿಲ್ಲ.,2025-01-10,Kannada,real
+R0209,Running Shoes,FleetFoot Nimbus 3,decent shoes. the laces are a bit cheap but the shoe itself is good.,2024-11-13,English,real
